@@ -1,0 +1,48 @@
+<mat-card class="auth-card">
+  <h2>Login</h2>
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Email</mat-label>
+      <input matInput formControlName="email" type="email" required />
+      <mat-error *ngIf="email.invalid && email.touched">
+        Valid email required
+      </mat-error>
+    </mat-form-field>
+
+    <br />
+
+    <mat-form-field appearance="outline" class="full-width">
+      <mat-label>Password</mat-label>
+      <input matInput formControlName="password" type="password" required />
+      <mat-error *ngIf="password.invalid && password.touched">
+        Password is required
+      </mat-error>
+    </mat-form-field>
+
+    <div class="button-group">
+      <button
+        mat-raised-button
+        color="primary"
+        class="full-width"
+        type="submit"
+        [disabled]="loginForm.invalid"
+      >
+        Login
+      </button>
+
+      <br/>
+
+      <small
+        >Don't have an account?
+        <button
+          mat-button
+          color="primary"
+          type="button"
+          routerLink="/auth/register"
+        >
+          Register
+        </button>
+      </small>
+    </div>
+  </form>
+</mat-card>

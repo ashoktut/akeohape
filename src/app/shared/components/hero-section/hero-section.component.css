@@ -1,0 +1,28 @@
+.hero-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background-color: #fff;
+  margin: 2rem auto;
+  border-radius: 8px;
+}
+
+.hero-text {
+  flex: 1 1 300px;
+}
+
+.hero-img {
+  max-width: 100%;
+  height: auto;
+  flex: 1 1 300px;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

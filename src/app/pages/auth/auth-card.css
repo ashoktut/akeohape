@@ -1,0 +1,21 @@
+.auth-card {
+  max-width: 400px;
+  margin: 3rem auto;
+  padding: 2rem;
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.alt-link {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* below is an extra added*/
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
